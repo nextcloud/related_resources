@@ -1,19 +1,21 @@
 # SPDX-FileCopyrightText: 2025 Nextcloud GmbH and Nextcloud contributors
 # SPDX-License-Identifier: MIT
-fe1239ed98a163abbdea3e0490c85458 appstore-build-publish.yml
-9f2b534bea27e8ec2dda7c1d772a664b block-merge-eol.yml
-25fc4c7e69e778e20bdc9eb0cc96367e block-merge-freeze.yml
-7f15fef2fde87aae0eb8386ded489372 command-compile.yml
-e6351c608939c31ae1e32923aa82aa10 dependabot-approve-merge.yml
-985f3ac7d51405c1601c742832a14120 lint-eslint.yml
-43fd0c5fb704cabc5f11cdfaf513236d lint-info-xml.yml
-4b40dd0073e16f74dd04e6d49dcc043d lint-php-cs.yml
-cfb31e47b6e9ab65e76c89b028754a4e lint-php.yml
-ab3a506506b1d7c1cea9593ecfd84366 lint-stylelint.yml
+f38dc60cbedf91bfe46d6d954db28185 appstore-build-publish.yml
+fa21381862065dcbff382d319d601f37 block-merge-eol.yml
+df9c3ffbea41138d5e80b1a68b14087d block-merge-freeze.yml
+dc9e7108a089533c9190ffdd31ff1aac command-compile.yml
+8793a89e00f8b56749af24bd0cf1e53c dependabot-approve-merge.yml
+82e70109fb7f75f7675daa08d4fcfb6f lint-eslint.yml
+6c63eedb9f4175449690e032773cc308 lint-info-xml.yml
+4c8f561064a4c5401b533ff1999841c7 lint-php-cs.yml
+4cc11b792c378c4bf40c6027616a8913 lint-php.yml
+df75785affe8b307069ba65b610bbc9f lint-stylelint.yml
 03759c9dc0fa748cb927b9f9cadf2925 node.yml
-aff9f466debc652013b43d1a11b32a0b npm-audit-fix.yml
-4ca2c2c4b1a73182667bab908e57c185 phpunit-sqlite.yml
-d1821b8a816578070ed8fd018f321f6d pr-feedback.yml
-6dc046dfbca5dc65d938265c518fcac4 psalm.yml
-2dbec18233063b42f4d8e03bbb43671c reuse.yml
-f5632e6d28c6afca9d4d46131fb48d57 update-nextcloud-ocp.yml
+c9388deea36b4b96bbf5d1b599972299 npm-audit-fix.yml
+8354963ed4fb8e953c7487887cf8b839 phpunit-sqlite.yml
+6c0a6e9c7ea7e567d30669f96b387e17 pr-feedback.yml
+58d55b805a7e91980b16749623677f69 psalm.yml
+221cebeb13a95c8091aa717a63990be8 reuse.yml
+99d849e388e8c4e79849d6cef6e9f5e7 update-nextcloud-ocp.yml
+cf8e272546cabbbd1e8c189f3681cfb0 npm-build.yml
+3e3f2e8c60b239e731d4ebe4508aca65 release-relay.yml
