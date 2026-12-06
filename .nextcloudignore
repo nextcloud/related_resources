@@ -20,6 +20,7 @@
 /psalm.xml
 /psalm.xml.license
 /README.md
+/REUSE.toml
 /src
 /stylelint.config.js
 /tests
