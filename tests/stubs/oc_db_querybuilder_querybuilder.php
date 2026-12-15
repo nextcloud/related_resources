@@ -741,6 +741,11 @@ class QueryBuilder extends TypedQueryBuilder {
  {
  }
 
+	#[\Override]
+ public function addValues(array $values): self
+ {
+ }
+
 	/**
 	 * Specifies a restriction over the groups of the query.
 	 * Replaces any previous having restrictions, if any.
