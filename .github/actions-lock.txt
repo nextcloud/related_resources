@@ -21,3 +21,4 @@ b80caa55ba1b5c2e290781536246b098 sync-workflow-templates.yml
 3b926d34635c4641a7f4e0af584f5c4a update-nextcloud-ocp.yml
 09afbe83ba75ae9929eccb6e3b45d1a8 npm-build.yml
 3e3f2e8c60b239e731d4ebe4508aca65 release-relay.yml
+180cf792b17b83632f811be6714d8298 block-stable-migrations.yml
