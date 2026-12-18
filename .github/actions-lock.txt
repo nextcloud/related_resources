@@ -13,7 +13,6 @@ e51c2e19a3f71eb21dbe34048aa33d86 lint-php-cs.yml
 03759c9dc0fa748cb927b9f9cadf2925 node.yml
 de2fc85a56fcd839e4889132014516ad npm-audit-fix.yml
 822b8e689f3140df74e7a711745cf55e phpunit-sqlite.yml
-c0309c46b2599b0b071961a28fa3e3e8 pr-feedback.yml
 af807299ccbec9756fe722607648bd46 psalm.yml
 5e9f2d17ce026870ff3644530d2405f6 reuse.yml
 b98678f4eb572e57fe3e06eee6196b0c sync-workflow-templates.yml
