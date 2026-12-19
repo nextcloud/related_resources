@@ -14,7 +14,7 @@ OC.L10N.register(
     "Talk" : "Talk",
     "Talk conversation \"%s\"" : "Talk-gesprek \"%s\"",
     "Related Resources" : "Gerelateerde bronnen",
-    "Displays resources related to current item in right panel" : "Geeft bronnen weer die verband houden met het huidige item in het rechterpaneel",
-    "Displays resources related to current item in right panel." : "Toont bronnen met betrekking tot het huidige item in het rechterpaneel."
+    "Displays resources related to current item in right panel" : "Geeft gerelateerde bronnen van het huidige item weer in het rechterpaneel",
+    "Displays resources related to current item in right panel." : "Geeft gerelateerde bronnen van het huidige item weer in het rechterpaneel."
 },
 "nplurals=2; plural=(n != 1);");
