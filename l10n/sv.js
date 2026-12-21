@@ -14,7 +14,7 @@ OC.L10N.register(
     "Talk" : "Talk",
     "Talk conversation \"%s\"" : "Talk-konversation \"%s\"",
     "Related Resources" : "Relaterade resurser",
-    "Displays resources related to current item in right panel" : "Visar resurser som hör till det aktuella objektet i den högra panelen",
-    "Displays resources related to current item in right panel." : "Visar resurser som hör till det aktuella objektet i den högra panelen."
+    "Displays resources related to current item in right panel" : "Visar resurser med anknytning till det aktuella objektet i den högra panelen",
+    "Displays resources related to current item in right panel." : "Visar resurser med anknytning till det aktuella objektet i den högra panelen."
 },
 "nplurals=2; plural=(n != 1);");
