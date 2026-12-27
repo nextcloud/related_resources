@@ -1,5 +1,7 @@
 { "translations": {
     "Calendar" : "ปฏิทิน",
-    "Files" : "ไฟล์"
+    "Deck" : "Deck",
+    "Files" : "ไฟล์",
+    "Talk" : "Talk"
 },"pluralForm" :"nplurals=1; plural=0;"
 }
