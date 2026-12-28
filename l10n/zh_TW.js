@@ -1,7 +1,7 @@
 OC.L10N.register(
     "related_resources",
     {
-    "Calendar" : "日曆",
+    "Calendar" : "行事曆",
     "Calendar \"%s\"" : "日曆「%s」",
     "Deck" : "Deck",
     "Deck board \"%s\"" : "Deck 看板「%s」",
