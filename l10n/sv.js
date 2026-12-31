@@ -4,7 +4,7 @@ OC.L10N.register(
     "Calendar" : "Kalender",
     "Calendar \"%s\"" : "Kalender \"%s\"",
     "Deck" : "Deck",
-    "Deck board \"%s\"" : "Deck-tavla \"%s\"",
+    "Deck board \"%s\"" : "Deck-tavlan ”%s”",
     "Files" : "Filer",
     "File \"%s\"" : "Fil \"%s\"",
     "Group Folder" : "Gruppmapp",
